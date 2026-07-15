@@ -1,0 +1,2 @@
+const n=document.getElementById('no');function moveNo(){n.style.position='absolute';n.style.left=Math.random()*70+'%';n.style.top=Math.random()*70+'%';}
+function yes(){document.querySelector('.page').style.display='none';document.getElementById('content').style.display='block';alert('Yayyy! 💖 I knew my Princess would say YES!');}
